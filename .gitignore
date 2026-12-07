@@ -1,0 +1,14 @@
+# Lokale Spielstände und Sicherungen
+[Ss][Aa][Vv][Ee][Gg][Aa][Mm][Ee]*.[Ss][Aa][Vv]
+[Ss][Aa][Vv][Ee][Gg][Aa][Mm][Ee]*.[Tt][Xx][Tt]
+*.bak
+*.tmp
+settings.txt
+steam_autocloud.vdf
+
+# Python-Artefakte
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
